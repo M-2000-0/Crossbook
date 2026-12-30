@@ -192,5 +192,6 @@ fn bench_engine() {
     println!("trades: {}", trades);
     println!("events: {}", book.events.len());
     println!("elapsed: {:.3}s", elapsed.as_secs_f64());
-    println!("throughput: {:.0} orders/sec (debug build; use --release for real numbers)", eps);
+    println!("throughput: {:.0} orders/sec", eps);
+    println!("note: run with --release for performance measurement");
 }

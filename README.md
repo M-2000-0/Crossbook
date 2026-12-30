@@ -1,5 +1,7 @@
 ﻿# crossbook
 
+[![ci](https://github.com/M-2000-0/Crossbook/actions/workflows/ci.yml/badge.svg)](https://github.com/M-2000-0/Crossbook/actions/workflows/ci.yml)
+
 Deterministic in-memory limit-order-book (LOB) matching engine (price–time FIFO) plus a seeded market simulator, baseline strategy, and metrics.
 
 ## Scope / invariant
@@ -57,6 +59,12 @@ Defaults (code): `steps=1000`, `seed=42`; default mode runs demo + all 3 regimes
 - **Throughput depends on machine/build mode**; `--bench` prints measured throughput for the local run (`--release` recommended for perf measurement). No benchmark number is guaranteed.
 - **Simulation P&L is model-dependent** (seed/regime/strategy parameters) and is not evidence of real-market performance.
 - **Strategy is a simple baseline** (`MarketMaker` refreshes quotes each step; no latency/adverse-selection model).
+
+## Artifacts / notes
+- Postmortem (design/bugs/decisions): `docs/postmortem.md`
+- Release benchmark capture (local run artifact): `reports/bench-release.txt`
+- Design notes: `docs/design-notes.md`
+- Spec: `docs/spec.md`
 
 ## Maintenance status
 - **Status:** active prototype / research artifact (v1).
